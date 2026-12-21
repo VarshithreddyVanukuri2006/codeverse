@@ -4,7 +4,7 @@ CodeVerse is an AI-assisted online judge and learning platform for students prac
 
 [Hosted app](https://codeverse-orpin.vercel.app/) · [Report a problem](https://github.com/VarshithreddyVanukuri2006/codeverse/issues) · [Contribute](#contribute)
 
-The hosted app returned a loading error on 21 December 2026. You can try the exercise below without an account or a running server.
+You can try the exercise below without an account or a running server.
 
 ## Practice — second distinct largest
 
@@ -57,17 +57,17 @@ console.log('All cases passed')
 
 ## Run the web app locally
 
-Install Node.js and npm, then clone the project.
+Install Node.js and pnpm, then clone the project.
 
 ~~~sh
 git clone https://github.com/VarshithreddyVanukuri2006/codeverse.git
 cd codeverse
-npm install
+pnpm install --no-frozen-lockfile
 ~~~
 
 Copy [.env.example](.env.example) to a local `.env` file. Use your development Supabase project for the configuration. Keep private keys out of browser code and commits. Review [supabase](supabase/) for backend setup and [the integration](src/integrations/supabase/) for how the app connects.
 
-Run `npm run dev` and open the local URL printed in the terminal. If sign-in fails, check the development project's allowed redirect URLs against the local address.
+Run `pnpm dev` and open the local URL printed in the terminal. If sign-in fails, check the development project's allowed redirect URLs against the local address.
 
 ## Contribute
 
