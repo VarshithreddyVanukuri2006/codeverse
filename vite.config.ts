@@ -15,5 +15,13 @@ export default defineConfig({
   },
   vite: {
     plugins: [mcpPlugin()],
+    // Keep Rolldown helpers with the SSR entry when Nitro repackages it for Vercel.
+    environments: {
+      ssr: {
+        build: {
+          rolldownOptions: { output: { codeSplitting: false } },
+        },
+      },
+    },
   },
 });
